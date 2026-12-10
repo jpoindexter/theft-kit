@@ -58,3 +58,9 @@ Then point your Claude Code or Codex config at the cloned path.
 ## License
 
 MIT
+
+## A task to try
+
+Prepare a handoff for a long-running task. Preserve the active outcome, the evidence already gathered and the next unresolved decision.
+
+Open [managing-context-window](managing-context-window/SKILL.md).
